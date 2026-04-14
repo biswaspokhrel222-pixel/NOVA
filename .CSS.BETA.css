@@ -1,0 +1,21 @@
+
+body { font-family: Arial; margin:0; background:#fafafa; }
+header { background:#111; color:#fff; padding:15px; display:flex; justify-content:space-between; align-items:center; }
+.logo { font-weight:bold; font-size:20px; }
+.logo span { color:#28a745; }
+input.search { padding:8px; width:200px; }
+.categories { display:flex; gap:10px; padding:10px; overflow:auto; background:#fff; }
+.categories button { padding:8px 12px; border:none; background:#ddd; border-radius:20px; cursor:pointer; }
+.slider { width:100%; height:220px; overflow:hidden; position:relative; }
+.slide { position:absolute; width:100%; height:100%; display:none; }
+.slide img { width:100%; height:100%; object-fit:cover; }
+.products { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:15px; padding:15px; }
+.card { border:1px solid #ddd; padding:10px; border-radius:10px; background:#fff; cursor:pointer; }
+.card img { width:100%; height:150px; object-fit:cover; }
+button { background:#28a745; color:#fff; border:none; padding:8px; cursor:pointer; border-radius:5px; margin-top:5px; }
+.cart { position:fixed; right:0; top:0; width:320px; height:100%; background:#f4f4f4; padding:15px; overflow:auto; }
+.details { padding:15px; background:#fff; margin:15px; border-radius:10px; }
+.gallery img { width:100px; margin:5px; }
+.section { padding:20px; background:#fff; margin:15px; border-radius:10px; }
+.chat { position:fixed; bottom:20px; right:20px; background:#25D366; color:#fff; padding:12px; border-radius:50px; text-decoration:none; }
+                                                                           
